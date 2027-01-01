@@ -1,0 +1,51 @@
+{
+  "MAGI2V100GenerateAV": {
+    "display_name": "Magi2 V100",
+    "inputs": {
+      "prompt": {
+        "name": "提示词"
+      },
+      "width": {
+        "name": "宽度"
+      },
+      "height": {
+        "name": "高度"
+      },
+      "seconds": {
+        "name": "秒数"
+      },
+      "fps": {
+        "name": "帧率"
+      },
+      "mode": {
+        "name": "运行模式"
+      },
+      "quality": {
+        "name": "质量"
+      },
+      "seed": {
+        "name": "随机种子"
+      },
+      "model": {
+        "name": "主模型"
+      },
+      "lora": {
+        "name": "六步 LoRA"
+      },
+      "video_vae": {
+        "name": "视频 VAE"
+      },
+      "audio_vae": {
+        "name": "音频 VAE"
+      },
+      "text_encoder": {
+        "name": "文本编码器"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "视频"
+      }
+    }
+  }
+}

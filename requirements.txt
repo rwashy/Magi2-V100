@@ -1,0 +1,23 @@
+# Existing PyTorch 2.8.0+cu128 on CPython 3.12
+pywin32>=311; sys_platform=="win32"
+nvidia-ml-py>=13.580.82
+psutil>=7.1
+av>=17.1
+numpy>=2.2
+pydantic>=2
+safetensors>=0.8
+zstandard>=0.25
+einops>=0.8
+Pillow
+# Shared dependencies for the isolated Qwen backend
+colorama
+PyYAML>=5.1
+requests>=2.25
+tqdm>=4.60
+filelock>=3.10
+fsspec>=2023.5
+httpx>=0.23,<1
+packaging>=20.9
+typing-extensions>=4.1
+regex>=2025.10.22
+typer
